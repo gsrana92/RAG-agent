@@ -40,3 +40,4 @@ class Settings(BaseSettings):
 
 # One shared instance — everyone does: from app.config import settings
 settings = Settings()
+

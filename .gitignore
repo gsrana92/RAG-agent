@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Generated data
+chroma_db/
+
+# Editor / OS
+.vscode/
+Thumbs.db

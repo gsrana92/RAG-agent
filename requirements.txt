@@ -1,0 +1,38 @@
+# --- Claude + agents ---
+langchain
+langchain-anthropic
+langgraph
+
+# --- RAG: loading & splitting ---
+langchain-community
+langchain-text-splitters
+pypdf
+
+# --- Embeddings (local, free) ---
+langchain-huggingface
+sentence-transformers
+
+# --- Vector database ---
+langchain-chroma
+chromadb
+
+# --- MCP ---
+mcp[cli]
+langchain-mcp-adapters
+
+# --- Backend ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- UI ---
+streamlit
+httpx
+
+# --- Config ---
+pydantic-settings
+python-dotenv
+
+# --- Dev tools ---
+pytest
+ruff

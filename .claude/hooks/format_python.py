@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 
-data = json.loads(sys.stdin)
+data = json.load(sys.stdin)
 file_path = data.get("tool_input", {}).get("file_path", "")
 
 if file_path.endswith(".py"):
